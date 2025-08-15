@@ -1,0 +1,10 @@
+[build]
+  publish = "."
+  functions = "netlify/functions"
+
+# Optional: ensure clean 404s route to index.html for a single-page app
+# Uncomment if needed:
+# [[redirects]]
+#   from = "/*"
+#   to = "/index.html"
+#   status = 200
